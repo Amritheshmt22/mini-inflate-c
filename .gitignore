@@ -1,0 +1,3 @@
+minigunzip
+src/*.o
+tmp/
